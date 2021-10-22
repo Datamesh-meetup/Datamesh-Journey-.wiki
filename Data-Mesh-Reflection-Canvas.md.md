@@ -1,6 +1,6 @@
 ### Data mesh framework / journey map/ reflection canvas / maturity curve 
 
-**1. [[Getting Data mesh Off the ground](https://github.com/Datamesh-meetup/Datamesh-Journey-/wiki/Getting-Data-Mesh-Off-the-Ground_Sidebar)]:** Industries of all kinds and sizes are looking forward to scale and monetize their data. While Data Mesh gives a lot of hope to the industry, how easy or tough is it for startups and big elephants to embark on this journey?
+**1. [Getting Data mesh Off the ground](https://github.com/Datamesh-meetup/Datamesh-Journey-/wiki/Getting-Data-Mesh-Off-the-Ground_Sidebar)]:** Industries of all kinds and sizes are looking forward to scale and monetize their data. While Data Mesh gives a lot of hope to the industry, how easy or tough is it for startups and big elephants to embark on this journey?
 
 **2. Key assumptions involved in the Data mesh journey:** With all the blessings, the decision for data mesh adoption has been done. Is this enough? What assumptions must be socialised? Is this important? 
 
