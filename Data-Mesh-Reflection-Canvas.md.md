@@ -1,4 +1,4 @@
-Data mesh framework / journey map/ reflection canvas / maturity curve 
+# Data mesh framework / journey map/ reflection canvas / maturity curve 
 
 **1. Getting Data Mesh Off the Ground:** Industries of all kinds and sizes are looking forward to scale and monetize their data. While Data Mesh gives a lot of hope to the industry, how easy or tough is it for startups and big elephants to embark on this journey?
 
