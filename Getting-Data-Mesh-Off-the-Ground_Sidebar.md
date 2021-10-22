@@ -1,0 +1,9 @@
+
+1. ### Getting people onboard to Data Mesh Journey
+
+Meetup Link - https://www.meetup.com/datamesh-professionals-meetup-group/events/281250146/
+Miro Board - https://miro.com/app/board/o9J_lqGCrEc=/
+Recording - 
+Summary - 
+Next Meetup - Identify Anti Patterns
+
